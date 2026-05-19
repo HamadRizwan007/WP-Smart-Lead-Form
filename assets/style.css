@@ -1,0 +1,91 @@
+/* WP Smart Lead Form - Modern, responsive styles */
+.wpslf-form {
+    max-width: 640px;
+    margin: 1.25rem auto;
+    padding: 1.25rem;
+    background: #ffffff;
+    border: 1px solid #e6e9ee;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(22,27,34,0.04);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.wpslf-form h2 {
+    margin: 0 0 0.75rem 0;
+    font-size: 1.25rem;
+    color: #1f2d3d;
+}
+
+.wpslf-lead-form p {
+    margin: 0 0 0.75rem 0;
+}
+
+.wpslf-lead-form input[type="text"],
+.wpslf-lead-form input[type="email"],
+.wpslf-lead-form input[type="url"],
+.wpslf-lead-form textarea {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #d6dde6;
+    border-radius: 8px;
+    background: #fbfdff;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+    color: #102030;
+}
+
+.wpslf-lead-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.wpslf-lead-form button[type="submit"] {
+    background: linear-gradient(180deg,#2d8cff 0%,#1c6fe8 100%);
+    color: #fff;
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, opacity .12s ease;
+}
+
+.wpslf-lead-form button[type="submit"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(28,111,232,0.18);
+}
+
+.wpslf-lead-form button[disabled] {
+    opacity: 0.7;
+    cursor: progress;
+}
+
+.wpslf-success {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: #ecf9f1;
+    color: #0b6b2f;
+    border: 1px solid #cfeed6;
+    margin-top: 0.75rem;
+}
+
+.wpslf-error {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: #fff6f6;
+    color: #a92828;
+    border: 1px solid #f3c4c4;
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 600px) {
+    .wpslf-form {
+        margin: 0.75rem;
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .wpslf-form h2 {
+        font-size: 1.05rem;
+    }
+}
